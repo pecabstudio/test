@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Pecab Studio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1 id="site-title"></h1>
+  <p id="site-description"></p>
+  <a href="projets.html">Voir les projets</a>
+</header>
+
+<script>
+fetch('data/home.json')
+.then(res => res.json())
+.then(data => {
+  document.getElementById('site-title').innerText = data.title;
+  document.getElementById('site-description').innerText = data.description;
+});
+</script>
+
+</body>
+</html>
